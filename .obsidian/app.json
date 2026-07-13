@@ -1,1 +1,8 @@
-{}
+{
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "99 Attachments",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "01 Sources",
+  "propertiesInDocument": "source",
+  "showUnsupportedFiles": true
+}

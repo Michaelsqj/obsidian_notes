@@ -1,0 +1,15 @@
+filters: type == "topic"
+properties:
+  file.name:
+    displayName: Topic
+  tags:
+    displayName: Tags
+  created:
+    displayName: Created
+views:
+  - type: table
+    name: Topics
+    order:
+      - file.name
+      - tags
+      - created

@@ -1,0 +1,33 @@
+filters: type == "writing"
+properties:
+  file.name:
+    displayName: Draft
+  writing_type:
+    displayName: Format
+  tags:
+    displayName: Tags
+  status:
+    displayName: Status
+  citation_style:
+    displayName: Citation style
+views:
+  - type: table
+    name: Active
+    filters:
+      and:
+        - status != "published"
+        - status != "parked"
+    order:
+      - file.name
+      - writing_type
+      - tags
+      - status
+      - citation_style
+  - type: table
+    name: All Writing
+    order:
+      - file.name
+      - writing_type
+      - tags
+      - status
+      - citation_style

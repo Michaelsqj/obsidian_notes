@@ -1,0 +1,72 @@
+filters: type == "source"
+properties:
+  file.name:
+    displayName: Source
+  source_type:
+    displayName: Type
+  tags:
+    displayName: Tags
+  status:
+    displayName: Status
+  added:
+    displayName: Added
+  metadata_status:
+    displayName: Metadata
+views:
+  - type: table
+    name: Active
+    filters: status == "active"
+    order:
+      - file.name
+      - source_type
+      - tags
+      - rating
+      - added
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: rating
+        direction: DESC
+  - type: table
+    name: Saved
+    filters: status == "saved"
+    order:
+      - file.name
+      - source_type
+      - tags
+      - added
+      - metadata_status
+  - type: table
+    name: Done
+    filters: status == "done"
+    order:
+      - file.name
+      - source_type
+      - tags
+      - rating
+      - added
+  - type: table
+    name: Missing Metadata
+    filters:
+      or:
+        - source_id.isEmpty()
+        - title.isEmpty()
+        - url.isEmpty()
+        - tags.isEmpty()
+        - metadata_status == "unverified"
+    order:
+      - file.name
+      - source_type
+      - source_id
+      - url
+      - tags
+      - metadata_status
+  - type: table
+    name: All Sources
+    order:
+      - file.name
+      - source_type
+      - tags
+      - status
+      - rating
+      - added

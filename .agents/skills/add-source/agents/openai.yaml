@@ -1,0 +1,4 @@
+interface:
+  display_name: "Add Source"
+  short_description: "Add a source using your chosen tags"
+  default_prompt: "Use $add-source to add this link with the tags I provide."

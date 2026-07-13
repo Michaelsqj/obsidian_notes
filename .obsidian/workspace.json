@@ -1,24 +1,20 @@
 {
   "main": {
-    "id": "5011405c98f768c5",
+    "id": "bebfaa640630f092",
     "type": "split",
     "children": [
       {
-        "id": "6ff10576e14f1885",
+        "id": "df6e87a3e46e2761",
         "type": "tabs",
         "children": [
           {
-            "id": "6a5b7c2885b14b5d",
+            "id": "06b4383960817841",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Paper Database Obsidian.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Paper Database Obsidian"
+              "title": "New tab"
             }
           }
         ]
@@ -27,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "475ed43aad10dacb",
+    "id": "e6e8325bf9629b1b",
     "type": "split",
     "children": [
       {
-        "id": "d0281f38dbac0baa",
+        "id": "41a3a0a2467a3347",
         "type": "tabs",
         "children": [
           {
-            "id": "d7f30ef4c14281fc",
+            "id": "e7fcb50225cbd9b5",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -48,7 +44,7 @@
             }
           },
           {
-            "id": "1b0351a9bf922a14",
+            "id": "449b2863247ccd3d",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -65,7 +61,7 @@
             }
           },
           {
-            "id": "c3d9fcf8b64c4935",
+            "id": "cb077ca5e6a3f0d6",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -81,20 +77,19 @@
     "width": 300
   },
   "right": {
-    "id": "0c5607c4043c2501",
+    "id": "52ef7791f4bf2e9e",
     "type": "split",
     "children": [
       {
-        "id": "44fc8cceadfcb7f4",
+        "id": "c781f057f231ca17",
         "type": "tabs",
         "children": [
           {
-            "id": "3ae2b39337177ae8",
+            "id": "9b00cb2ac2ab5d8a",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Paper Database Obsidian.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,25 +99,24 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Paper Database Obsidian"
+              "title": "Backlinks"
             }
           },
           {
-            "id": "877b64e3c84d1a5f",
+            "id": "fa2120da99f899f3",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Paper Database Obsidian.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Paper Database Obsidian"
+              "title": "Outgoing links"
             }
           },
           {
-            "id": "17f4ba83988e2895",
+            "id": "1c85f368a9a3d736",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -137,7 +131,7 @@
             }
           },
           {
-            "id": "2e2b226ec6873e37",
+            "id": "2b5a0dcedee66607",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -151,58 +145,79 @@
             }
           },
           {
-            "id": "ee8176466b60e504",
+            "id": "964e6a4af9b9404c",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Paper Database Obsidian.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Paper Database Obsidian"
-            }
-          },
-          {
-            "id": "f05b3c8d34427c1e",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "title": "Outline"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "bases:Create new base": false
     }
   },
-  "active": "6a5b7c2885b14b5d",
+  "active": "06b4383960817841",
   "lastOpenFiles": [
-    "Dashboard.base",
-    "New Architecture/HYPER-CONNECTIONS.md",
-    "New Architecture/Summary.md",
-    "New Architecture/YOCO.md",
-    "SSL/SimCLR.md",
-    "New Architecture/Untitled.md",
-    "SSL/MoCo.md",
-    "Paper Database Obsidian.md"
+    "System/Indexes/sources.jsonl",
+    "System/Vault Schema.md",
+    "System/Tag Pool.md",
+    "System/Indexes",
+    "System",
+    "README.md",
+    "GEMINI.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "99 Attachments/Pasted image 20250119115744.png",
+    "99 Attachments/Pasted image 20250119111540.png",
+    "99 Attachments/Pasted image 20250115162632.png",
+    "99 Attachments",
+    "90 Templates/Writing.md",
+    "90 Templates/Weekly Reflection.md",
+    "90 Templates/Topic.md",
+    "90 Templates/Source.md",
+    "90 Templates",
+    "04 Reflections",
+    "03 Writing",
+    "02 Topics/RWKV Series.md",
+    "02 Topics/Alternative Neural Architectures.md",
+    "02 Topics",
+    "01 Sources/zhu-2024-hyper-connections - Hyper-Connections.md",
+    "01 Sources/yang-2023-gated-linear-attention - Gated Linear Attention Transformers with Hardware-Efficient Training.md",
+    "01 Sources/sun-2024-yoco - You Only Cache Once.md",
+    "01 Sources/sun-2023-retnet - Retentive Network.md",
+    "01 Sources/qin-2024-hgrn2 - HGRN2 Gated Linear RNNs with State Expansion.md",
+    "01 Sources/peng-2025-rwkv-7-goose - RWKV-7 Goose.md",
+    "01 Sources/peng-2024-eagle-finch - Eagle and Finch.md",
+    "01 Sources/ouyang-2022-neighborhood-embedding - Self-Supervised Learning of Neighborhood Embedding for Longitudinal MRI.md",
+    "01 Sources/he-2019-moco - Momentum Contrast for Unsupervised Visual Representation Learning.md",
+    "01 Sources/goldstein-2024-goldfinch - GoldFinch.md",
+    "01 Sources/github-eleutherai-lm-evaluation-harness - Language Model Evaluation Harness.md",
+    "01 Sources/chen-2020-simclr - A Simple Framework for Contrastive Learning of Visual Representations.md",
+    "01 Sources",
+    "00 Home/Writing Board.base",
+    "00 Home/Topic Board.base",
+    "00 Home/Research Hub.md",
+    "New Architecture/images/Pasted image 20250119115744.png",
+    "New Architecture/images/Pasted image 20250119111540.png",
+    "New Architecture/images/Pasted image 20250115162632.png"
   ]
 }
