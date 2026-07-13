@@ -1,0 +1,4 @@
+interface:
+  display_name: "Develop Topic"
+  short_description: "Co-develop a flexible topic scratch board"
+  default_prompt: "Use $develop-topic to start a shared scratch board for this idea."

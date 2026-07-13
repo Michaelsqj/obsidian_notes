@@ -1,10 +1,27 @@
 {
   "types": {
     "aliases": "aliases",
-    "cssclasses": "multitext",
+    "schema_version": "number",
+    "type": "text",
+    "source_type": "text",
+    "source_id": "text",
+    "title": "text",
+    "creators": "multitext",
+    "year": "number",
+    "published": "date",
+    "updated": "date",
+    "url": "text",
+    "doi": "text",
+    "arxiv_id": "text",
+    "license": "text",
     "tags": "tags",
-    "data creation": "date",
-    "categories": "multitext",
-    "status": "multitext"
+    "status": "text",
+    "rating": "number",
+    "added": "date",
+    "metadata_status": "text",
+    "created": "date",
+    "writing_type": "text",
+    "citation_style": "text",
+    "review_date": "date"
   }
 }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cite Source"
+  short_description: "Insert verified Markdown citations and references"
+  default_prompt: "Use $cite-source to cite this work in my current Markdown draft."
